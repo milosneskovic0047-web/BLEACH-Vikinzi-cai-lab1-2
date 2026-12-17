@@ -41,6 +41,8 @@ if ($method === 'POST') {
     $newTask = [
         'id' => time(),
         'title' => htmlspecialchars(trim($input['title']), ENT_QUOTES, 'UTF-8'),
+        'author' => htmlspecialchars(trim($input['author']), ENT_QUOTES, 'UTF-8'),
+        'priority'=> $priority,
         'done' => false
     ];
 
